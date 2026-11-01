@@ -1,21 +1,13 @@
-# Technical Roadmap & Milestones
+# Roadmap
 
-The development of **Prompt Secret & PII Masker for LLMs** is organized into four strategic milestones:
+- [x] v0.1: detector and patterns for keys and tokens (#1, #8)
+- [x] v0.2: placeholder vault, Moroccan and international personal data (#2, #9)
+- [x] v0.3: restore values in replies, local proxy (#3, #10)
+- [x] v0.4: streaming through the proxy (#11)
 
-## Milestone Breakdown
+## Not tested yet
+- The proxy against the real Anthropic and OpenAI APIs (so far: a fake provider).
 
-### Milestone v0.1 — Foundation & Core Scaffolding
-* **Objective:** High-performance Regex & entropy scanner for API keys, tokens, and credentials.
-* **Deliverables:** Core architecture, basic pipeline, standard documentation, and CI integration.
-
-### Milestone v0.2 — Feature Expansion & Deep Pipelines
-* **Objective:** PII entity recognition (emails, phones, Moroccan CIN, IBAN, credit cards).
-* **Deliverables:** Multimodal ingestion, expanded domain models, and automated test suites.
-
-### Milestone v0.3 — Intelligence, Refinement & Safety
-* **Objective:** Deterministic token pseudonymization and bi-directional de-masking proxy.
-* **Deliverables:** Advanced evaluation logic, heuristic calibration, and performance profiling.
-
-### Milestone v0.4 — Production Readiness & Ecosystem Integration
-* **Objective:** Local streaming proxy intercepting OpenAI/Anthropic/Gemini HTTP requests.
-* **Deliverables:** Client UI / CLI tooling, cloud deployment manifests, and partner integrations.
+## Next
+- Browser extension for chat UIs (#4).
+- Publish on npm.

@@ -1,26 +1,10 @@
-# Welcome to the Prompt Secret & PII Masker for LLMs Wiki
+# Prompt Mask
 
-Welcome to the official documentation for **Prompt Secret & PII Masker for LLMs** (`@Bosaj/prompt-secret-mask`).
+Keeps API keys, tokens and personal data out of AI prompts: replaces them with placeholders before they leave your machine, and puts them back in the reply. A web page, a CLI and a local proxy for LLM SDKs.
 
-## Project Overview
+**Live:** https://prompt-mask.vercel.app · **Code and usage:** [README](https://github.com/Bosaj/prompt-secret-mask#readme)
 
-Ultra-fast zero-dependency CLI & proxy masking API keys, credentials, PII, and company secrets from LLM prompts before they leave your network.
-
----
-
-## Documentation Navigation
-
-* **[Architecture & System Design](1-Architecture)** — High-level architecture, module decomposition, and data flow.
-* **[Roadmap & Milestones](2-Roadmap)** — Version progression, future features, and release schedules.
-* **[Developer Setup & Contribution](Developer-Setup)** — Local environment setup, test execution, and CI/CD workflows.
-
----
-
-## Key Principles & Quality Standards
-
-1. **Deterministic Quality:** 100% automated test coverage for core business logic and critical paths.
-2. **Security & Privacy First:** Zero unencrypted credentials, explicit consent gates, and secure communication channels.
-3. **Open Collaboration:** Adherence to Conventional Commits and semantic versioning.
-
----
-*Maintained with excellence by [@Bosaj](https://github.com/Bosaj).*
+## Pages
+- [[1-Architecture]]: how each part works
+- [[2-Roadmap]]: what is done, and what is untested
+- [[Developer-Setup]]: running it locally
