@@ -2,7 +2,7 @@
 
 Keeps API keys, tokens and personal data out of AI prompts: replaces them with placeholders before they leave your machine, and puts them back in the reply. A web page, a CLI and a local proxy for LLM SDKs.
 
-**Live:** https://prompt-mask.vercel.app · **Code and usage:** [README](https://github.com/Bosaj/prompt-secret-mask#readme)
+**Live:** https://prompt-mask-lac.vercel.app · **Code and usage:** [README](https://github.com/Bosaj/prompt-secret-mask#readme)
 
 ## Pages
 - [[1-Architecture]]: how each part works
